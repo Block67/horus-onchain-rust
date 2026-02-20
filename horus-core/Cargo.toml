@@ -1,0 +1,11 @@
+[package]
+name = "horus-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "chrono"] }
+serde = { version = "1.0", features = ["derive"] }
+chrono = { version = "0.4", features = ["serde"] }
+bitcoin = { version = "0.32", features = ["serde"] }
+dotenvy = "0.15"

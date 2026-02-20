@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "horus-api",
+    "horus-indexer",
+    "horus-core",
+]
+resolver = "2"

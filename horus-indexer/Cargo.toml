@@ -1,0 +1,16 @@
+[package]
+name = "horus-indexer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+bitcoin = { version = "0.32", features = ["serde"] }
+bitcoincore-rpc = "0.19"
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "chrono"] }
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+dotenvy = "0.15"
+tracing = "0.1"
+horus-core = { path = "../horus-core" }
+redis = { version = "0.25", features = ["tokio-comp", "aio"] }
